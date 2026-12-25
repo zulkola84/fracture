@@ -1,0 +1,379 @@
+{
+ "slope_per_unit_strain": 3.5782482357824823,
+ "strain_78kg": {
+  "working length 33 mm": 0.13119129126832335,
+  "working length 67 mm": 0.24959522461672792,
+  "working length 100 mm": 0.34620803877035455,
+  "working length 133 mm": 0.4261048508270727,
+  "plate 4 mm from bone": 0.39265500701686545,
+  "plate 6 mm thick": 0.2513818583825073
+ },
+ "strain_far_78kg": {
+  "working length 33 mm": 0.2286814844502233,
+  "working length 67 mm": 0.4351441976102998,
+  "working length 100 mm": 0.6036300302913057,
+  "working length 133 mm": 0.7430181910032555,
+  "plate 4 mm from bone": 0.6499882929130205,
+  "plate 6 mm thick": 0.43348794318289646
+ },
+ "shear_over_axial": {
+  "working length 33 mm": 0.28898450517757696,
+  "working length 67 mm": 0.24752490927418014,
+  "working length 100 mm": 0.25515818981293176,
+  "working length 133 mm": 0.27775312699164756,
+  "plate 4 mm from bone": 0.2509490075815616,
+  "plate 6 mm thick": 0.26971039296353927
+ },
+ "factor_78kg": {
+  "slows": {
+   "working length 33 mm": 0.6130526275472195,
+   "working length 67 mm": 0.8261341266839622,
+   "working length 100 mm": 1.0,
+   "working length 133 mm": 1.1437835045496103,
+   "plate 4 mm from bone": 1.0835866625748087,
+   "plate 6 mm thick": 0.8293493796781376
+  },
+  "moderate": {
+   "working length 33 mm": 0.8087622719405674,
+   "working length 67 mm": 0.8087622719405674,
+   "working length 100 mm": 1.0,
+   "working length 133 mm": 1.2175517766829598,
+   "plate 4 mm from bone": 1.1341591270135698,
+   "plate 6 mm thick": 0.8087622719405674
+  },
+  "helps": {
+   "working length 33 mm": 1.6311813294087487,
+   "working length 67 mm": 1.210457197808692,
+   "working length 100 mm": 1.0,
+   "working length 133 mm": 0.8742913287543623,
+   "plate 4 mm from bone": 0.9228611190394399,
+   "plate 6 mm thick": 1.2057644516332673
+  }
+ },
+ "same": {
+  "working length 33 mm": {
+   "normal": [
+    50.05,
+    0.15
+   ],
+   "delayed": [
+    84.96,
+    0.12
+   ]
+  },
+  "working length 67 mm": {
+   "normal": [
+    28.6,
+    0.12
+   ],
+   "delayed": [
+    67.7,
+    0.12
+   ]
+  },
+  "working length 100 mm": {
+   "normal": [
+    17.32,
+    0.12
+   ],
+   "delayed": [
+    52.88,
+    0.11
+   ]
+  },
+  "working length 133 mm": {
+   "normal": [
+    10.86,
+    0.14
+   ],
+   "delayed": [
+    40.99,
+    0.13
+   ]
+  },
+  "plate 4 mm from bone": {
+   "normal": [
+    14.53,
+    0.09
+   ],
+   "delayed": [
+    48.4,
+    0.12
+   ]
+  },
+  "plate 6 mm thick": {
+   "normal": [
+    13.13,
+    0.09
+   ],
+   "delayed": [
+    44.72,
+    0.12
+   ]
+  },
+  "133 minus 100": {
+   "normal": [
+    -6.47,
+    0.2
+   ],
+   "delayed": [
+    -11.9,
+    0.13
+   ]
+  }
+ },
+ "slows": {
+  "working length 33 mm": {
+   "normal": [
+    22.26,
+    0.11
+   ],
+   "delayed": [
+    62.22,
+    0.12
+   ]
+  },
+  "working length 67 mm": {
+   "normal": [
+    19.57,
+    0.14
+   ],
+   "delayed": [
+    57.19,
+    0.12
+   ]
+  },
+  "working length 100 mm": {
+   "normal": [
+    17.32,
+    0.12
+   ],
+   "delayed": [
+    52.88,
+    0.11
+   ]
+  },
+  "working length 133 mm": {
+   "normal": [
+    15.15,
+    0.11
+   ],
+   "delayed": [
+    48.43,
+    0.12
+   ]
+  },
+  "plate 4 mm from bone": {
+   "normal": [
+    17.54,
+    0.11
+   ],
+   "delayed": [
+    52.99,
+    0.1
+   ]
+  },
+  "plate 6 mm thick": {
+   "normal": [
+    7.97,
+    0.14
+   ],
+   "delayed": [
+    34.64,
+    0.11
+   ]
+  },
+  "133 minus 100": {
+   "normal": [
+    -2.18,
+    0.09
+   ],
+   "delayed": [
+    -4.45,
+    0.11
+   ]
+  }
+ },
+ "moderate": {
+  "working length 33 mm": {
+   "normal": [
+    38.48,
+    0.07
+   ],
+   "delayed": [
+    79.25,
+    0.08
+   ]
+  },
+  "working length 67 mm": {
+   "normal": [
+    18.67,
+    0.1
+   ],
+   "delayed": [
+    57.37,
+    0.15
+   ]
+  },
+  "working length 100 mm": {
+   "normal": [
+    17.32,
+    0.12
+   ],
+   "delayed": [
+    52.88,
+    0.11
+   ]
+  },
+  "working length 133 mm": {
+   "normal": [
+    15.07,
+    0.09
+   ],
+   "delayed": [
+    49.22,
+    0.17
+   ]
+  },
+  "plate 4 mm from bone": {
+   "normal": [
+    17.86,
+    0.12
+   ],
+   "delayed": [
+    53.88,
+    0.12
+   ]
+  },
+  "plate 6 mm thick": {
+   "normal": [
+    7.26,
+    0.11
+   ],
+   "delayed": [
+    33.77,
+    0.1
+   ]
+  },
+  "133 minus 100": {
+   "normal": [
+    -2.26,
+    0.1
+   ],
+   "delayed": [
+    -3.66,
+    0.12
+   ]
+  }
+ },
+ "helps": {
+  "working length 33 mm": {
+   "normal": [
+    76.43,
+    0.1
+   ],
+   "delayed": [
+    95.58,
+    0.05
+   ]
+  },
+  "working length 67 mm": {
+   "normal": [
+    39.09,
+    0.1
+   ],
+   "delayed": [
+    76.73,
+    0.12
+   ]
+  },
+  "working length 100 mm": {
+   "normal": [
+    17.32,
+    0.12
+   ],
+   "delayed": [
+    52.88,
+    0.11
+   ]
+  },
+  "working length 133 mm": {
+   "normal": [
+    7.45,
+    0.14
+   ],
+   "delayed": [
+    33.7,
+    0.08
+   ]
+  },
+  "plate 4 mm from bone": {
+   "normal": [
+    11.9,
+    0.13
+   ],
+   "delayed": [
+    43.77,
+    0.13
+   ]
+  },
+  "plate 6 mm thick": {
+   "normal": [
+    20.06,
+    0.15
+   ],
+   "delayed": [
+    54.91,
+    0.09
+   ]
+  },
+  "133 minus 100": {
+   "normal": [
+    -9.88,
+    0.2
+   ],
+   "delayed": [
+    -19.18,
+    0.14
+   ]
+  }
+ },
+ "sensitivity": {
+  "reference": 17.2760009765625,
+  "initial load 20%": {
+   "working length 33 mm": 27.1,
+   "working length 67 mm": 20.79,
+   "working length 133 mm": 14.4
+  },
+  "initial load 50%": {
+   "working length 33 mm": 17.04,
+   "working length 67 mm": 17.8,
+   "working length 133 mm": 15.9
+  },
+  "movement at the far cortex": {
+   "working length 33 mm": 16.64,
+   "working length 67 mm": 17.68,
+   "working length 133 mm": 15.97
+  },
+  "half the effect": {
+   "working length 33 mm": 32.3,
+   "working length 67 mm": 22.38,
+   "working length 133 mm": 13.67
+  },
+  "double the effect": {
+   "working length 33 mm": 12.77,
+   "working length 67 mm": 16.55,
+   "working length 133 mm": 16.58
+  },
+  "four times the effect": {
+   "working length 33 mm": 6.7,
+   "working length 67 mm": 14.42,
+   "working length 133 mm": 17.67
+  }
+ },
+ "effect_multiplier_at_equality": {
+  "working length 133 mm": 2.96,
+  "working length 67 mm": 1.61,
+  "working length 33 mm": 1.38
+ }
+}

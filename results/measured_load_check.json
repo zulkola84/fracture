@@ -1,0 +1,285 @@
+{
+ "MPa_per_Nm": 37.622807017543856,
+ "model_moment_78kg": 16.82824994171136,
+ "share_week2": 0.9095242975450031,
+ "measured_scaled": [
+  3.6175768023802553,
+  13.208361813341863,
+  32.89470999373674
+ ],
+ "walking": 20.0,
+ "factors": {
+  "q1": 0.21497047018618048,
+  "median": 0.784892181842566,
+  "q3": 1.9547314847161994,
+  "walking": 1.1884777127315527
+ },
+ "runs": {
+  "measured median": {
+   "normal": {
+    "P52": [
+     7.45,
+     0.7
+    ],
+    "median_week": 15.2,
+    "above_900MPa": [
+     0.0,
+     0.0
+    ]
+   },
+   "delayed": {
+    "P52": [
+     32.48,
+     0.49
+    ],
+    "median_week": 16.5,
+    "above_900MPa": [
+     0.0,
+     0.01
+    ]
+   },
+   "none": {
+    "P52": [
+     97.37,
+     0.08
+    ],
+    "median_week": 16.7,
+    "above_900MPa": null
+   },
+   "designs": {
+    "working length 33 mm": [
+     31.85,
+     0.46
+    ],
+    "working length 67 mm": [
+     14.58,
+     0.41
+    ],
+    "working length 100 mm": [
+     7.45,
+     0.7
+    ],
+    "working length 133 mm": [
+     4.07,
+     0.06
+    ]
+   }
+  },
+  "reference": {
+   "normal": {
+    "P52": [
+     17.28,
+     0.42
+    ],
+    "median_week": 12.5,
+    "above_900MPa": [
+     0.02,
+     0.02
+    ]
+   },
+   "delayed": {
+    "P52": [
+     52.91,
+     0.16
+    ],
+    "median_week": 13.1,
+    "above_900MPa": [
+     0.2,
+     0.08
+    ]
+   },
+   "none": {
+    "P52": [
+     99.79,
+     0.06
+    ],
+    "median_week": 12.4,
+    "above_900MPa": null
+   },
+   "designs": {
+    "working length 33 mm": [
+     50.05,
+     0.38
+    ],
+    "working length 67 mm": [
+     28.8,
+     0.43
+    ],
+    "working length 100 mm": [
+     17.28,
+     0.42
+    ],
+    "working length 133 mm": [
+     10.82,
+     0.53
+    ]
+   }
+  },
+  "walking 20 Nm": {
+   "normal": {
+    "P52": [
+     27.42,
+     0.45
+    ],
+    "median_week": 10.8,
+    "above_900MPa": [
+     0.41,
+     0.08
+    ]
+   },
+   "delayed": {
+    "P52": [
+     66.7,
+     0.08
+    ],
+    "median_week": 11.1,
+    "above_900MPa": [
+     2.65,
+     0.06
+    ]
+   },
+   "none": {
+    "P52": [
+     99.99,
+     0.01
+    ],
+    "median_week": 10.3,
+    "above_900MPa": null
+   },
+   "designs": {
+    "working length 33 mm": [
+     62.91,
+     0.17
+    ],
+    "working length 67 mm": [
+     40.79,
+     0.28
+    ],
+    "working length 100 mm": [
+     27.42,
+     0.45
+    ],
+    "working length 133 mm": [
+     18.67,
+     0.61
+    ]
+   }
+  },
+  "measured upper quartile": {
+   "normal": {
+    "P52": [
+     63.24,
+     0.2
+    ],
+    "median_week": 6.9,
+    "above_900MPa": [
+     18.65,
+     0.27
+    ]
+   },
+   "delayed": {
+    "P52": [
+     91.84,
+     0.14
+    ],
+    "median_week": 6.7,
+    "above_900MPa": [
+     51.79,
+     0.24
+    ]
+   },
+   "none": {
+    "P52": [
+     100.0,
+     0.0
+    ],
+    "median_week": 6.2,
+    "above_900MPa": null
+   },
+   "designs": {
+    "working length 33 mm": [
+     88.79,
+     0.16
+    ],
+    "working length 67 mm": [
+     75.33,
+     0.13
+    ],
+    "working length 100 mm": [
+     63.24,
+     0.2
+    ],
+    "working length 133 mm": [
+     52.59,
+     0.36
+    ]
+   }
+  }
+ },
+ "two_stage_none": {
+  "measured median|1.0": {
+   "started52": [
+    0.14,
+    0.03
+   ],
+   "P52": [
+    0.13,
+    0.03
+   ],
+   "P104": [
+    0.57,
+    0.08
+   ],
+   "late_share": 0.994,
+   "median_week": 75.041
+  },
+  "measured median|1.22": {
+   "started52": [
+    3.66,
+    0.08
+   ],
+   "P52": [
+    3.41,
+    0.07
+   ],
+   "P104": [
+    8.29,
+    0.07
+   ],
+   "late_share": 0.912,
+   "median_week": 59.43
+  },
+  "walking 20 Nm|1.0": {
+   "started52": [
+    26.13,
+    0.13
+   ],
+   "P52": [
+    25.57,
+    0.11
+   ],
+   "P104": [
+    39.08,
+    0.19
+   ],
+   "late_share": 0.702,
+   "median_week": 38.182
+  },
+  "walking 20 Nm|1.22": {
+   "started52": [
+    62.42,
+    0.21
+   ],
+   "P52": [
+    61.18,
+    0.17
+   ],
+   "P104": [
+    73.94,
+    0.07
+   ],
+   "late_share": 0.441,
+   "median_week": 23.287
+  }
+ }
+}

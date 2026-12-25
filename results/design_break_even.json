@@ -1,0 +1,10 @@
+{
+ "reference": 0.172760009765625,
+ "factor": {
+  "working length 133 mm": 1.216,
+  "plate 4 mm from bone": 1.079,
+  "working length 67 mm": 0.782,
+  "working length 33 mm": 0.543,
+  "gap 12 mm": 0.651
+ }
+}

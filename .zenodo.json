@@ -1,0 +1,36 @@
+{
+  "title": "Fracture: code and results for fatigue crack arrest under a load that falls with healing",
+  "upload_type": "software",
+  "description": "Three-dimensional finite element stress intensity factors, a Paris law crack growth model under a load history from published telemetry, Monte Carlo and Sobol analyses, a femur, plate and callus model, and an equivalent-cycle criterion for crack arrest in a titanium femoral locking plate. Computational study based on published data only. Supports the manuscript 'Fatigue crack arrest under a load that falls with healing: probabilistic fracture mechanics of a titanium femoral locking plate'.",
+  "creators": [
+    {
+      "name": "Ahmad, Zulkifli",
+      "affiliation": "Faculty of Mechanical and Automotive Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, 26600 Pekan, Pahang, Malaysia",
+      "orcid": "0000-0003-3206-567X"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "fatigue crack growth",
+    "crack arrest",
+    "stress intensity factor",
+    "equivalent cycles",
+    "probabilistic fracture mechanics",
+    "bone plate",
+    "titanium"
+  ],
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.15131/shef.data.4578298.v1",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23696181",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ]
+}
