@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite it as below."
 title: "Fracture: code and results for fatigue crack arrest under a load that falls with healing"
 type: software
 version: "1.0.0"
+doi: 10.5281/zenodo.25636881
 license: MIT
 repository-code: "https://github.com/zulkola84/fracture"
 abstract: "Three-dimensional finite element stress intensity factors, a Paris law crack growth model under a load history from published telemetry, Monte Carlo and Sobol analyses, a femur, plate and callus model, and an equivalent-cycle criterion for crack arrest in a titanium femoral locking plate. Computational study based on published data only."

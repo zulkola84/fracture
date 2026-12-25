@@ -59,6 +59,10 @@ For a plate with an initial crack of 0.05 to 0.5 mm, the probability of fracture
 
 The full list of sources is in the paper.
 
+## Archive
+
+Version 1.0.0 is archived on Zenodo: https://doi.org/10.5281/zenodo.25636881
+
 ## Licence
 
 The code is under the MIT licence (see `LICENSE`). The femur surfaces in `data/` stay under CC BY 4.0 and must be credited to M. Viceconti.
